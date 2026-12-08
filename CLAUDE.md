@@ -45,6 +45,8 @@
 
 - 06.11.2026: גשר מארק ובינה (https://arc-and-bina.vercel.app). `index.html` (וגם `app/index.html`) טוען את `https://arc-and-bina.vercel.app/bridge.js`. מי שמגיע עם `?ab_q=...&ab_back=...` לפני ה-# רואה פס תחתון עם שאלת המחקר וכפתור חזרה. הניתוב קורא רק את ה-hash, ולכן הפרמטרים לא מפריעים. הקישורים הנכנסים: "נהר" אל `#/place?id=h11`, "זרע" אל `#/place?id=a8`, "דבורה" אל `#/place?id=a9`. המיפוי בצד השני: `BRIDGES` ב-`src/data.js` של ArcAndBina-GH. `CACHE` ב-`sw.js` עלה ל-`three-rings-v2`.
 
+- 06.11.2026: גשר מארק ובינה (https://arc-and-bina.vercel.app). `index.html` (וגם `app/index.html`) טוען את `https://arc-and-bina.vercel.app/bridge.js`. מי שמגיע עם `?ab_q=...&ab_back=...` לפני ה-# רואה פס תחתון עם שאלת המחקר וכפתור חזרה. הניתוב קורא רק את ה-hash, ולכן הפרמטרים לא מפריעים. הקישורים הנכנסים: "נהר" אל `#/place?id=h11`, "זרע" אל `#/place?id=a8`, "דבורה" אל `#/place?id=a9`. המיפוי בצד השני: `BRIDGES` ב-`src/data.js` של ArcAndBina-GH. `CACHE` ב-`sw.js` עלה ל-`three-rings-v2`.
+
 ## למדנו בבנייה
 - `scripts/test-atlas.cjs` נכשל גם על main (03.11.2026): כותרת "אטלס העיר" לא נמצאת בשם מדויק, ו-`require.resolve('vite/bin/vite.js')` חסום ב-exports של vite. צריך תיקון נפרד.
 - שרת הניתוב routing.openstreetmap.de מחזיר 403 לדפדפן אוטומטי (headless), אף שה-CORS פתוח. לכן בעורך: OSRM, אחריו Valhalla (valhalla1.openstreetmap.de, polyline6), ובסוף קו ישר מסומן.
@@ -81,3 +83,5 @@
 - דפי האפליקציה נטענים לפי דרישה ב־App; אין לאחד שוב את כל רכיבי המפה והמעבדות לחבילת הפתיחה.
 - `workspace.css` נטען אחרי `app.css` ב־main. טיפוגרפיה והיררכיה נקיות; צבעי הטבעות נשמרים למשמעותם. מובייל 390/desktop1440 נבדקו.
 - תוכנית פיילוט אוטומטית יוצרת רעיונות לבדיקה, לא סטטוס מאושר. שלבי הפיילוט אינם מועדי ביצוע או תקציב מאושרים.
+
+- 08.12.2026: קישור מהמבט על לכלי המעקב המשותף עם עצבה (https://maakav-tochnit-av.vercel.app, ריפו MaakavTochnitAvPlace-GH). כלי המעקב מקשר חזרה לדפי הטבעות.
